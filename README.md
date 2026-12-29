@@ -23,7 +23,7 @@
 ```powershell
 git clone https://github.com/draininglovestory/l0veCorrupter
 cd l0veCorrupter
-pyinstaller --onefile --windowed --name l0veCorrupter --icon assets/icon.png --add-binary "bin/ffmpeg.exe;." --add-data "assets;assets" main.py
+pyinstaller --onefile --windowed --name l0veCorrupter --icon assets/icon.png --add-binary "bin/ffmpeg.exe;bin" --add-data "assets;assets" main.py
 ```
 
 </details>
@@ -50,7 +50,7 @@ Build manually:
 ```powershell
 git clone https://github.com/draininglovestory/l0veCorrupter
 cd l0veCorrupter
-pyinstaller --onefile --windowed --name l0veCorrupter --icon assets/icon.png --add-binary "bin/ffmpeg.exe;." --add-data "assets;assets" main.py
+pyinstaller --onefile --windowed --name l0veCorrupter --icon assets/icon.png --add-binary "bin/ffmpeg.exe;bin" --add-data "assets;assets" main.py
 ```
 
 </details>
