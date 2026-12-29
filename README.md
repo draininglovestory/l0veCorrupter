@@ -29,7 +29,7 @@ pyinstaller --onefile --windowed --name l0veCorrupter --icon assets/icon.png --a
 </details>
 
 <details>
-<summary>:en: ENG</summary>
+<summary>:us: ENG</summary>
 
 A glitch art utility that creates a datamosh effect in media files by corrupting bytes. Built with wxPython
 ## Features
